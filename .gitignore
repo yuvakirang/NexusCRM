@@ -1,0 +1,36 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Django
+staticfiles/
+media/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Database files and backups
+*.sqlite3*
+*.json.bak
+backend/nexuscrm_data.json
+backend/neon_before_import.json
+neon_before_import.json
+
+# Node
+node_modules/
+dist/
+frontend/dist/
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
